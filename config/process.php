@@ -22,7 +22,7 @@ global $argv;
 return [
     'webman' => [
         'handler' => Http::class,
-        'listen' => 'http://0.0.0.0:8888',
+        'listen' => sprintf('http://%s:%s', getenv('HOST') ?: '127.0.0.1', getenv('PORT') ?: '8888'),
         'count' => cpu_count() * 4,
         'user' => '',
         'group' => '',

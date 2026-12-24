@@ -1,6 +1,6 @@
 <?php
 
-namespace app\admin\controller;
+namespace app\api\client\controller;
 
 use support\Request;
 use support\think\Db;
